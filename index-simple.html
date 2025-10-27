@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BnB Property Rental - House or Flat Tenancy AST</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header usando Flexbox -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <div class="logo">
+                    <div class="logo__house">
+                        <div class="logo__roof"></div>
+                        <div class="logo__body"></div>
+                    </div>
+                    <div class="logo__text">
+                        <span class="logo__main">bnb</span>
+                        <span class="logo__sub">Specialist.com</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#" class="nav__link nav__link--active">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#" class="nav__link">Shop</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#" class="nav__link">About</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header__search search">
+                <input type="text" class="search__input" placeholder="Search">
+                <button class="search__btn">🔍</button>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- Main Content usando CSS Grid -->
+    <main class="main">
+        <!-- Product Section -->
+        <section class="product">
+            <div class="product__container">
+                <!-- Galería de imágenes usando Flexbox -->
+                <div class="gallery">
+                    <div class="gallery__main">
+                        <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=500&h=375&fit=crop&crop=center" alt="Tenancy Agreement Documents" class="gallery__main-img">
+                    </div>
+                    <div class="gallery__thumbnails">
+                        <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=80&h=80&fit=crop&crop=center" alt="Document 1" class="gallery__thumb gallery__thumb--active">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=center" alt="Document 2" class="gallery__thumb">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=80&h=80&fit=crop&crop=center" alt="Document 3" class="gallery__thumb">
+                    </div>
+                </div>
+
+                <!-- Info del producto usando Flexbox -->
+                <div class="product__info info">
+                    <h1 class="info__title">House or Flat Tenency AST Agreement</h1>
+                    <div class="info__price">$39.00</div>
+                    
+                    <div class="info__description">
+                        <p>Comprehensive Rental Property Management Contract (AST) Template for landlords.</p>
+                        <p>This agreement serves as a record of commitments for both parties and prevents conflicts.</p>
+                    </div>
+
+                    <!-- Purchase section usando Flexbox -->
+                    <div class="purchase">
+                        <div class="purchase__quantity">
+                            <button class="purchase__qty-btn purchase__qty-btn--minus">-</button>
+                            <input type="number" value="1" class="purchase__qty-input">
+                            <button class="purchase__qty-btn purchase__qty-btn--plus">+</button>
+                        </div>
+                        <button class="purchase__add-cart btn btn--primary">
+                            🛒 Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Description Section -->
+        <section class="description">
+            <div class="description__container">
+                <h2 class="description__title">Description</h2>
+                <div class="description__content">
+                    <div class="features">
+                        <div class="features__item">
+                            <span class="features__icon">✓</span>
+                            <span class="features__text">INSTANT DOWNLOAD</span>
+                        </div>
+                    </div>
+                    
+                    <div class="description__text">
+                        <h3>Rental Contract Template</h3>
+                        <p>Comprehensive Property Management Contract (AST) Template.</p>
+                        <p>Essential for landlords looking to manage their property professionally.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Products usando CSS Grid -->
+        <section class="related">
+            <div class="related__container">
+                <h2 class="related__title">Related Products</h2>
+                <div class="related__grid">
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=300&h=225&fit=crop&crop=center" alt="Tenancy Agreement">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Tenancy Agreement Template</h3>
+                            <div class="product-card__price">$39.00</div>
+                            <button class="product-card__btn btn btn--secondary">🛒</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=300&h=225&fit=crop&crop=center" alt="BnB Contract">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">BnB Contract</h3>
+                            <div class="product-card__price">$39.00</div>
+                            <button class="product-card__btn btn btn--secondary">🛒</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card__image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=225&fit=crop&crop=center" alt="Rental Agreement">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Rental Agreement</h3>
+                            <div class="product-card__price">$39.00</div>
+                            <button class="product-card__btn btn btn--secondary">🛒</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer usando CSS Grid -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="logo logo--footer">
+                        <div class="logo__house">
+                            <div class="logo__roof"></div>
+                            <div class="logo__body"></div>
+                        </div>
+                        <div class="logo__text">
+                            <span class="logo__main">bnb</span>
+                            <span class="logo__sub">Specialist.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer__info">
+                    <div class="footer__section">
+                        <h3 class="footer__heading">Contact</h3>
+                        <div class="footer__contact">
+                            <p>Email: contact@bnbspecialist.com</p>
+                            <p>Phone: +44 777 227 078</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer__section">
+                        <h3 class="footer__heading">Links</h3>
+                        <ul class="footer__links">
+                            <li><a href="#" class="footer__link">Privacy Policy</a></li>
+                            <li><a href="#" class="footer__link">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">Copyright © 2022. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
